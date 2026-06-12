@@ -1,0 +1,3 @@
+{"id":1,"model":"Iphone 15","manufacturer":"Apple","screensize":"6.12 inches","dimensions":"5.81x2.82x0.31 inches","weight":"171g","year":2023,"os":"IOS","score":85,"desc_href":"1description.part.html"}
+{"id":2,"model":"Galaxy S24","manufacturer":"Samsung","screensize":"6.2 inches","dimensions":"5.78x2.78x0.3 inches","weight":"168g","year":2024,"os":"Android","score":94,"desc_href":"2description.part.html"}
+{"id":3,"model":"Pixel 9","manufacturer":"Google","screensize":"6.3 inches","dimensions":"6x2.8x0.3 inches","weight":"198g","year":2024,"os":"Android","score":81,"desc_href":"3description.part.html"}
